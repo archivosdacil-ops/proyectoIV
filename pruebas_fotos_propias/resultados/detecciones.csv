@@ -1,0 +1,48 @@
+modelo,imagen,confianza,x1,y1,x2,y2
+yolo26n_original,WhatsApp Image 2026-12-06 at 14.58.39.jpeg,0.787,635,684,956,892
+yolo26n_original,WhatsApp Image 2026-12-06 at 14.59.31.jpeg,0.762,678,673,938,914
+yolo26n_original,WhatsApp Image 2026-12-06 at 15.01.22 (1).jpeg,,,,,
+yolo26n_original,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.917,482,631,880,1002
+yolo26n_original,WhatsApp Image 2026-12-06 at 15.05.49.jpeg,0.719,669,695,1037,968
+yolo26n_original,WhatsApp Image 2026-12-06 at 15.06.32.jpeg,,,,,
+yolo26n_original,WhatsApp Image 2026-12-06 at 15.07.15.jpeg,0.383,358,93,1154,614
+best150,WhatsApp Image 2026-12-06 at 14.58.39.jpeg,0.911,635,691,951,894
+best150,WhatsApp Image 2026-12-06 at 14.59.31.jpeg,0.92,682,671,937,911
+best150,WhatsApp Image 2026-12-06 at 15.01.22 (1).jpeg,0.314,0,70,371,368
+best150,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.869,483,626,883,998
+best150,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.413,890,628,941,709
+best150,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.285,1009,622,1196,709
+best150,WhatsApp Image 2026-12-06 at 15.05.49.jpeg,0.926,667,697,1030,961
+best150,WhatsApp Image 2026-12-06 at 15.06.32.jpeg,0.735,564,623,923,1059
+best150,WhatsApp Image 2026-12-06 at 15.06.32.jpeg,0.338,396,275,1903,1080
+best150,WhatsApp Image 2026-12-06 at 15.07.15.jpeg,,,,,
+last150,WhatsApp Image 2026-12-06 at 14.58.39.jpeg,0.879,636,685,953,893
+last150,WhatsApp Image 2026-12-06 at 14.59.31.jpeg,0.926,685,666,933,908
+last150,WhatsApp Image 2026-12-06 at 14.59.31.jpeg,0.42,1,425,204,960
+last150,WhatsApp Image 2026-12-06 at 15.01.22 (1).jpeg,0.506,0,85,368,367
+last150,WhatsApp Image 2026-12-06 at 15.01.22 (1).jpeg,0.385,54,1023,1261,1080
+last150,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.911,484,598,892,999
+last150,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.476,4,630,381,1080
+last150,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.256,1010,624,1208,711
+last150,WhatsApp Image 2026-12-06 at 15.05.49.jpeg,0.937,668,692,1034,963
+last150,WhatsApp Image 2026-12-06 at 15.05.49.jpeg,0.584,1619,221,1763,431
+last150,WhatsApp Image 2026-12-06 at 15.06.32.jpeg,0.754,562,624,922,1063
+last150,WhatsApp Image 2026-12-06 at 15.06.32.jpeg,0.416,395,161,1858,1080
+last150,WhatsApp Image 2026-12-06 at 15.07.15.jpeg,,,,,
+best300,WhatsApp Image 2026-12-06 at 14.58.39.jpeg,0.77,635,686,957,891
+best300,WhatsApp Image 2026-12-06 at 14.59.31.jpeg,0.757,678,674,938,915
+best300,WhatsApp Image 2026-12-06 at 15.01.22 (1).jpeg,,,,,
+best300,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.908,482,632,880,1002
+best300,WhatsApp Image 2026-12-06 at 15.05.49.jpeg,0.718,670,698,1035,968
+best300,WhatsApp Image 2026-12-06 at 15.06.32.jpeg,,,,,
+best300,WhatsApp Image 2026-12-06 at 15.07.15.jpeg,,,,,
+last300,WhatsApp Image 2026-12-06 at 14.58.39.jpeg,0.887,632,596,953,899
+last300,WhatsApp Image 2026-12-06 at 14.59.31.jpeg,0.949,681,664,936,910
+last300,WhatsApp Image 2026-12-06 at 14.59.31.jpeg,0.593,502,0,1920,1074
+last300,WhatsApp Image 2026-12-06 at 15.01.22 (1).jpeg,0.787,0,0,383,367
+last300,WhatsApp Image 2026-12-06 at 15.01.22 (1).jpeg,0.67,337,522,917,863
+last300,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.872,483,586,881,1000
+last300,WhatsApp Image 2026-12-06 at 15.04.17.jpeg,0.512,993,600,1391,706
+last300,WhatsApp Image 2026-12-06 at 15.05.49.jpeg,0.926,661,683,1033,962
+last300,WhatsApp Image 2026-12-06 at 15.06.32.jpeg,0.727,566,597,912,1061
+last300,WhatsApp Image 2026-12-06 at 15.07.15.jpeg,0.835,362,89,1154,587
